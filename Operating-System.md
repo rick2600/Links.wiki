@@ -1,2 +1,2 @@
 * [The little book about OS development](http://feederio.com/files/book/14827085210811_30667265cfdc32b3f8f4a1305d3eff90.pdf)
- * [Writing a Simple Operating System from Scratch](https://www.cs.bham.ac.uk/~exr/lectures/opsys/10_11/lectures/os-dev.pdf)
+* [Writing a Simple Operating System from Scratch](https://www.cs.bham.ac.uk/~exr/lectures/opsys/10_11/lectures/os-dev.pdf)
