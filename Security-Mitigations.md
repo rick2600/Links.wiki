@@ -1,0 +1,1 @@
+* [Manual Control Flow Guard in C](http://nullprogram.com/blog/2017/01/21/)
