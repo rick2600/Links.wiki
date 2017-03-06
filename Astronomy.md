@@ -1,2 +1,2 @@
 * [Teach Astronomy](http://www.teachastronomy.com/textbook/)
-* http://www.apolo11.com/curiosidades.php?posic=dat_20090312-063756.inc
+* [Saiba como os cientistas sabem a composição química dos planetas e estrelas](http://www.apolo11.com/curiosidades.php?posic=dat_20090312-063756.inc)
